@@ -1,0 +1,9 @@
+uuid = "00c5f8e8-0dca-463c-9ad8-5183812c88df"
+name = "Last.fm (portage v3)"
+description = "Use tags from Last.fm as genre. Port of the Picard 2 Last.fm plugin."
+version = "1.0.0"
+api = ["3.0"]
+authors = ["Lukáš Lalinský", "Philipp Wolfer"]
+license = "GPL-2.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
+categories = ["metadata"]
